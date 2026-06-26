@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laptop Lenovo IdeaPad",
+    "precio": 799.99
+  },
+  {
+    "id": 2,
+    "nombre": "Mouse Logitech G203",
+    "precio": 29.99
+  },
+  {
+    "id": 3,
+    "nombre": "Teclado Mecánico Redragon",
+    "precio": 59.99
+  },
+  {
+    "id": 4,
+    "nombre": "Monitor Samsung 24\"",
+    "precio": 189.99
+  },
+  {
+    "id": 5,
+    "nombre": "Auriculares Sony WH-CH520",
+    "precio": 79.99
+  },
+  {
+    "id": 6,
+    "nombre": "Disco SSD Kingston 1TB",
+    "precio": 99.99
+  },
+  {
+    "id": 7,
+    "nombre": "Memoria RAM Corsair 16GB",
+    "precio": 74.99
+  },
+  {
+    "id": 8,
+    "nombre": "Webcam Logitech C920",
+    "precio": 69.99
+  },
+  {
+    "id": 9,
+    "nombre": "Tablet Samsung Galaxy Tab A9",
+    "precio": 249.99
+  },
+  {
+    "id": 10,
+    "nombre": "Smartphone Xiaomi Redmi Note 14",
+    "precio": 299.99
+  }
+]
